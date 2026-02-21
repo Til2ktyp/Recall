@@ -1,0 +1,8 @@
+{
+  "interval_value": 5,
+  "interval_unit": "seconds",
+  "save_path": "C:\\Users\\[DEIN_BENUTZERNAME]\\Recall_Screenshots",
+  "resolution": "Original",
+  "monitors": [0],
+  "bg_color": "#1a1a2e"
+}
